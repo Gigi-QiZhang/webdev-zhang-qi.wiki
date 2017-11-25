@@ -1,7 +1,5 @@
 # Marathon Website
-***
 ## Project Description
-***
 ### Team Members:
 * Qi Zhang
 * Shiyu Wang
