@@ -1,5 +1,7 @@
 # Marathon Website
+***
 ## Project Description
+***
 ### Team Members:
 * Qi Zhang
 * Shiyu Wang
@@ -59,3 +61,4 @@ Lastly, domain objects have relationships:
 * One to Many
   1. One organization has many events
   2. One athletes have many running results
+***
